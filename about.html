@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>О магазине — Листок</title>
+<script>
+    (function(){try{var t=localStorage.getItem("tt");document.documentElement.dataset.theme=(t==="dark"||t==="light")?t:"light";}catch(e){document.documentElement.dataset.theme="light";}})();
+  </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="about">
+
+  <svg width="0" height="0" style="position:absolute">
+    <defs>
+      <linearGradient id="sg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#5aa0ff"/>
+        <stop offset="1" stop-color="#8b5cf6"/>
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <header>
+    <div class="w nav">
+      <a class="logo" href="index.html" aria-label="Листок — главная страница"><i aria-hidden="true">✎</i><span>Лист<b>ок</b></span></a>
+      <nav id="nav">
+        <a href="index.html" data-p="home">Главная</a>
+        <a href="products.html" data-p="products">Товары</a>
+        <a href="advantages.html" data-p="contacts">Контакты</a>
+        <a href="about.html" data-p="about">О нас</a>
+      </nav>
+      <div class="ic"><div class="site-search-wrap"><input class="global-search" id="globalSearch" type="search" placeholder="Найти товар…" aria-label="Поиск по сайту" autocomplete="off"><div class="site-search-suggestions" id="siteSearchSuggestions" role="listbox" aria-label="Подсказки поиска"></div></div><button class="ib" id="favb" aria-label="Избранное">♡</button><button class="ib" id="compareb" aria-label="Сравнение">⇄</button>
+        <button class="ib" id="th" aria-label="Сменить тему">🌙</button>
+        <button class="ib" id="cartb" aria-label="Корзина">🛒<span class="cnt" id="cc">0</span></button>
+        <button class="ib" id="accb">👤 <span id="accn">Войти</span></button>
+        <button class="ib burger" id="bg" aria-label="Меню">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <div class="w ph">
+      <h1>О магазине «Листок»</h1>
+      <p>Мы верим, что порядок в делах начинается с простых вещей: удобной ручки, любимого блокнота и рабочего стола, на котором приятно находиться.</p>
+    </div>
+
+    <section style="padding-top:30px">
+      <div class="w two">
+        <div>
+          <h2 style="font-size:36px;margin-bottom:16px">Наша идея</h2>
+          <p>«Листок» — небольшой магазин канцелярии для тех, кто любит записывать идеи, планировать задачи и создавать что-то своими руками. В каталоге собрали товары для школы, офиса и творчества.</p>
+          <p>Хотим, чтобы нужные мелочи было легко найти, а выбор не превращался в отдельную задачу. Поэтому у товаров есть понятные описания, категории и фотографии-иллюстрации.</p>
+        </div>
+        <div class="art" style="height:340px">
+          <div class="a1" data-i="school" style="top:10%"></div>
+          <div class="a2" data-i="sketch" style="width:120px"></div>
+          <div class="a3" data-i="pencil" style="width:150px"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="sh">
+          <div>
+            <h2>Что для нас важно</h2>
+            <p>Стараемся сделать покупки понятными и приятными.</p>
+          </div>
+        </div>
+        <div class="g3 about-values">
+          <article class="fc"><div class="e">🧭</div><h3>Понятный выбор</h3><p>Пишем о товарах простым языком и показываем, для чего они подойдут.</p></article>
+          <article class="fc"><div class="e">🔬</div><h3>Любовь к деталям</h3><p>Считаем, что даже обычная тетрадь может вдохновить на новую идею.</p></article>
+          <article class="fc"><div class="e">🤝</div><h3>Забота о заказе</h3><p>Стараемся аккуратно собирать заказы и отвечать на вопросы покупателей.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w two about-story">
+        <div>
+          <h2 style="font-size:32px;margin-bottom:14px">Небольшие вещи для больших планов</h2>
+          <p>Идея магазина появилась из простой мысли: канцелярию не обязательно выбирать по остаточному принципу. Красивый блокнот, удобная ручка или набор цветных карандашей могут сделать привычные дела чуть приятнее.</p>
+          <p>Мы собрали базовые принадлежности и несколько товаров для творчества, чтобы можно было подобрать комплект под свои привычки и задачи.</p>
+        </div>
+        <div class="about-facts">
+          <div><b>01</b><span>Собираем товары для разных задач</span></div>
+          <div><b>02</b><span>Добавляем понятные описания и категории</span></div>
+          <div><b>03</b><span>Оставляем возможность сравнить и сохранить товары</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt">
+      <div class="w">
+        <div class="sh">
+          <div>
+            <h2>Кто работает над проектом</h2>
+          </div>
+        </div>
+        <div class="g3">
+          <div class="tm">
+            <div class="av">АТ</div>
+            <h3>Алексей Смирнов</h3>
+            <small>Автор проекта</small>
+          </div>
+          <div class="tm">
+            <div class="av">МС</div>
+            <h3>Мария Крылова</h3>
+            <small>Работа с ассортиментом</small>
+          </div>
+          <div class="tm">
+            <div class="av">ИК</div>
+            <h3>Денис Орлов</h3>
+            <small>Помощь покупателям</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="w">
+        <div class="sh">
+          <div>
+            <h2>Контакты и поддержка</h2>
+            <p>Остались вопросы по каталогу или оформлению заказа? Напишите нам или позвоните.</p>
+          </div>
+        </div>
+        <div class="map">
+          <div class="map-illustration" role="img" aria-label="Листок — онлайн-магазин канцелярии с доставкой по России">
+            <span class="map-pin">✎</span>
+            <div><b>«Листок» — онлайн-магазин</b><small>Доставка по России</small></div>
+            <span class="map-leaf leaf-one">✿</span>
+            <span class="map-leaf leaf-two">✦</span>
+          </div>
+          <div class="ml">
+            <div class="contact-details">
+              <h3>«Листок» — на связи</h3>
+              <p><span>📍</span><span><b>Адрес</b>г. Москва, ул. Лесная, д. 7</span></p>
+              <p><span>✉️</span><span><b>Почта</b><a href="mailto:hello@listok-shop.ru">hello@listok-shop.ru</a></span></p>
+              <p><span>📞</span><span><b>Телефон</b><a href="tel:+74951234567">+7 (495) 123-45-67</a></span></p>
+              <p><span>🕘</span><span><b>Время работы</b>Ежедневно, 9:00–21:00</span></p>
+            </div>
+            <a class="btn p" href="products.html">Перейти в каталог</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="w">
+      <div class="fg">
+        <div>
+          <a class="logo" href="index.html" aria-label="Листок — главная страница"><i aria-hidden="true">✎</i><span>Лист<b>ок</b></span></a>
+          <p style="margin-top:14px">Канцелярия для учёбы, работы и творчества. Простые вещи, которые помогают собраться с мыслями и идеями.</p>
+        </div>
+        <div>
+          <h4>Разделы</h4>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="products.html">Товары</a></li>
+            <li><a href="advantages.html">Контакты</a></li>
+            <li><a href="about.html">О нас</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul class="contact-list">
+            <li><span aria-hidden="true">📍</span> г. Москва, ул. Лесная, д. 7</li>
+            <li><span aria-hidden="true">📞</span> <a href="tel:+74951234567">+7 (495) 123-45-67</a></li>
+            <li><span aria-hidden="true">🕘</span> Ежедневно с 9:00 до 21:00</li>
+            <li><span aria-hidden="true">✉️</span> <a href="mailto:hello@listok-shop.ru">hello@listok-shop.ru</a></li>
+          </ul>
+          <div class="social-links" aria-label="Мы в социальных сетях">
+            <a href="https://vk.com/" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте" title="ВКонтакте"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h3c.3 0 .5.2.6.5.8 2.4 1.8 3.8 2.5 4.2.3.2.5 0 .5-.4V8.1c0-.7-.3-.9-.9-1.1V6.5h4.5v.6c-.6.1-.8.4-.8 1v3.7c0 .4.2.6.5.4 1-.7 2-2.2 2.6-4.4.1-.3.3-.5.6-.5h2.8c.4 0 .6.3.5.7-.4 1.6-1.6 3.6-2.7 4.9-.3.3-.3.6 0 .9 1.1 1 2.2 2.3 2.9 3.7.2.4 0 .7-.4.7h-3.1c-.3 0-.5-.1-.7-.4-.7-1.1-1.5-2-2.4-2.6-.4-.3-.7-.1-.7.4v1.9c0 .4-.2.7-.7.7h-1c-3.8 0-6.5-2.6-8.1-7.5C2.5 8.1 2.5 7 3 7z"/></svg></a>
+            <a href="https://t.me/" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.5 4.5 18.3 20c-.2 1.1-.9 1.4-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.2L5.7 13.6.8 12c-1.1-.3-1.1-1 .2-1.5L20 3.1c.9-.3 1.7.2 1.5 1.4z"/></svg></a>
+            <a href="https://youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="cp">© 2026 «Листок». Учебный проект.</div>
+    </div>
+  </footer>
+
+  <!-- Личный кабинет -->
+  <div class="ov" id="acc">
+    <div class="md" role="dialog" aria-modal="true">
+      <div id="accbody"></div>
+    </div>
+  </div>
+
+  <!-- Корзина -->
+  <aside class="dr" id="dr">
+    <div class="row" style="justify-content:space-between;align-items:center">
+      <h2 style="font-size:24px">Корзина</h2>
+      <button class="ib" id="drx">✕</button>
+    </div>
+    <div class="body" id="drb"></div>
+    <div id="drf"></div>
+  </aside>
+
+  <!-- Чат -->
+  <div class="chat">
+    <div class="cw" id="cw">
+      <div class="ch">
+        <div>
+          <b>Консультант «Листок»</b>
+          <small>● онлайн, отвечаем сразу</small>
+        </div>
+        <button id="cx" aria-label="Закрыть">✕</button>
+      </div>
+      <div class="ms" id="ms"></div>
+      <div class="qs" id="qs"></div>
+      <form class="cb" id="cf">
+        <input id="ci" placeholder="Напишите сообщение…" autocomplete="off">
+        <button class="btn p" style="padding:10px 16px">➤</button>
+      </form>
+    </div>
+    <button class="cf" id="cfb" aria-label="Открыть чат">💬</button>
+  </div>
+
+
+  <div class="ov" id="productModal"><div class="md product-md" id="productbody"></div></div>
+  <div class="ov" id="favModal"><div class="md wide-md" id="favbody"></div></div>
+  <div class="ov" id="compareModal"><div class="md wide-md" id="comparebody"></div></div>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
